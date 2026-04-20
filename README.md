@@ -1,20 +1,116 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 🚀 STADIUM.OS – AI Crowd Intelligence Engine
 
-# Run and deploy your AI Studio app
+An interactive, real-time simulation system designed to improve crowd management in large-scale sporting venues.
 
-This contains everything you need to run your app locally.
+---
 
-View your app in AI Studio: https://ai.studio/apps/55f2f176-a1ce-4949-9664-90c9675fde8e
+## 🧠 Problem
 
-## Run Locally
+Managing tens of thousands of people in stadiums is extremely challenging:
 
-**Prerequisites:**  Node.js
+* Unpredictable crowd movement
+* Long waiting times
+* High risk of congestion or stampedes
+* Lack of real-time coordination
 
+---
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## 💡 Solution
+
+**STADIUM.OS** is a simulation-driven system that:
+
+* Models crowd movement in real time
+* Predicts congestion before it happens
+* Optimizes flow dynamically
+* Handles emergency evacuation scenarios
+
+---
+
+## 🎯 Key Features
+
+* 🔴 **Live Crowd Simulation**
+  Visualizes crowd movement using interactive nodes (each representing a group of people)
+
+* 🌡️ **Heatmap Visualization**
+  Detects and highlights high-density zones
+
+* 🔮 **Predictive Mode**
+  Simulates crowd conditions for the next few minutes
+
+* ⚡ **Flow Optimization**
+  Dynamically redistributes crowd movement to reduce congestion
+
+* 🚨 **Emergency Mode**
+  Simulates evacuation with controlled and directed flow
+
+* 🧭 **Structured Navigation System**
+  Movement is restricted to realistic paths (corridors, gates, exits)
+
+* 📊 **Insights Panel**
+  Displays crowd density, efficiency, and risk zones
+
+---
+
+## 🖥️ Tech Stack
+
+* **Frontend:** React + Tailwind CSS
+* **Animations:** Framer Motion
+* **Logic:** Simulation-based (no heavy backend required)
+* **Design:** Dark, futuristic control dashboard UI
+
+---
+
+## ⚙️ How It Works
+
+1. Each dot represents a group of attendees
+2. Each group has a target (exit, food court, seating area)
+3. Movement follows structured paths (not random)
+4. Density is calculated per zone
+5. The system reacts based on user actions:
+
+* Predict → simulates future congestion
+* Optimize → redistributes flow
+* Emergency → triggers evacuation behavior
+
+---
+
+## 🎬 Demo
+
+👉 Add your demo video / link here
+
+---
+
+## 📸 Screenshots
+
+👉 Add UI screenshots here
+
+---
+
+## 🚀 Future Improvements
+
+* Real-time camera integration (CCTV-based detection)
+* ML-based crowd prediction models
+* IoT integration (smart gates, sensors)
+* Mobile app for attendees
+* Voice-controlled AI system
+
+---
+
+## 🌍 Use Cases
+
+* Stadiums & sports events
+* Concerts & festivals
+* Airports & metro stations
+* Emergency evacuation systems
+
+---
+
+## 👨‍💻 Author
+
+Aryan Ojha
+
+---
+
+## ⭐ Final Note
+
+This project is a concept demonstration of how AI-driven systems can transform crowd management and improve safety in large-scale events.
